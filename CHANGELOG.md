@@ -35,3 +35,9 @@ NPM security update ([CVE-2023-42282](https://github.com/advisories/GHSA-78xj-cg
 - Dropped support for Node.js v21.x
 - Upgraded outdated NPM packages
 - NPM security updates
+
+## [0.1.6] 2026-12-07
+
+- Replaced scrollTo with animated equiv.
+- Upgraded outdated NPM packages
+- NPM security updates
