@@ -72,7 +72,7 @@ class ScrollTargetTrigger {
 
     window.addEventListener('scroll', this.listener);
 
-    window.scrollTo({
+    window.scrollBy({
       behavior,
       left: 0,
       top: targetPos
