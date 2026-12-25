@@ -41,3 +41,10 @@ NPM security update ([CVE-2023-42282](https://github.com/advisories/GHSA-78xj-cg
 - Replaced scrollTo with animated equiv.
 - Upgraded outdated NPM packages
 - NPM security updates
+
+## [0.2.0] 2026-12-25
+
+- Upgraded ESLint to v10 major release
+- Upgraded Babel to v8 major release
+- Removed @babel/core (bundled with CLI)
+- Removed unused preset/configuration
