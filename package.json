@@ -7,7 +7,7 @@
     "build": "babel src -s -D -d dist && npm run minify-js",
     "lint": "eslint src test",
     "minify-js": "node-minify --compressor uglify-js --input 'dist/scroll-target-trigger.js' --output 'dist/scroll-target-trigger.min.js'",
-    "prepack": "npm run build",
+    "prepack": "npm run lint && npm run build",
     "test": "wdio wdio.conf.js"
   },
   "repository": {
