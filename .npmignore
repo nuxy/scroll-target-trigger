@@ -3,5 +3,6 @@
 eslint.config.js
 ISSUE_TEMPLATE.md
 package.*
+SECURITY.md
 test
 wdio.conf.js
